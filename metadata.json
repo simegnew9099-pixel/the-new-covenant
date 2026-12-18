@@ -1,0 +1,6 @@
+{
+  "name": "The New Covenant",
+  "description": "Minimalist bilingual (English & Amharic) Spiritual Learning Management System and Community app with study modules, audio/PDF library, live fellowship rooms, and proctored assessments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
